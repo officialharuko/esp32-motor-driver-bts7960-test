@@ -1,0 +1,6 @@
+Designator,Component,Package,LCSC Part,Quantity,Notes
+U1,ESP32-WROOM-32 DevKit,30-Pin Module,C2837372,1,Main 3.3V PWM & I2C controller
+MD1,BTS7960 43A H-Bridge Motor Driver,Module,C2681534,1,Dual BTN7960B high-current H-bridge
+DISP1,1.3 inch SH1106 I2C OLED (0x3C),4-Pin Header,C5248024,1,128x64 monochrome OLED status display
+F1,ATO Blade Fuse 30A + Holder,Through-Hole,C9579,1,Battery B+ motor rail protection
+C1,1000uF 35V Electrolytic Capacitor,Radial,C176524,1,Bulk decoupling across VMOT and PGND

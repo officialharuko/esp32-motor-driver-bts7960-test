@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1050" width="1600" height="1050">
+<rect x="0" y="0" width="1600" height="1050" fill="#F8FAFC"/>
+<rect x="20" y="20" width="1560" height="1010" fill="#FFFFFF" stroke="#0F2942" stroke-width="3" rx="6"/>
+<text x="45" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F2942">ESP32 + BTS7960 43A H-BRIDGE &amp; SH1106 OLED BENCH SCHEMATIC</text>
+<text x="45" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">EasyEDA Standard Source | 5 kHz Dual PWM Drive + I2C Status Display</text>
+<rect x="20" y="20" width="1560" height="1010" rx="4" fill="#FFFFFF" stroke="#0F2942" stroke-width="3"/>
+<text x="45" y="55" font-family="Consolas, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0F2942">ESP32 + BTS7960 43A H-BRIDGE &amp; SH1106 OLED BENCH SCHEMATIC</text>
+<text x="45" y="80" font-family="Consolas, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#475569">EasyEDA Standard Source | 5 kHz Dual PWM Drive + I2C Status Display</text>
+<rect x="40" y="110" width="740" height="390" rx="4" fill="#F8FAFC" stroke="#0F2942" stroke-width="2"/>
+<rect x="40" y="110" width="740" height="32" rx="4" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+<text x="54" y="131" font-family="Consolas, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">CONTROLLER: ESP32-WROOM-32 DEVKIT</text>
+<text x="54" y="160" font-family="Consolas, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#1A5F7A">LCSC: C2837372 | 3.3V Logic</text>
+<rect x="60" y="178" width="250" height="248" rx="4" fill="#FFFFFF" stroke="#1A5F7A" stroke-width="2"/>
+<text x="74" y="200" font-family="Consolas, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#0F2942">U1: ESP32</text>
+<text x="74" y="230" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">GPIO 25</text>
+<line x1="310" y1="226" x2="395" y2="226" stroke="#0284C7" stroke-width="2"/>
+<text x="405" y="228" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0284C7">NET: MOTOR_RPWM</text>
+<text x="405" y="243" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">Forward PWM (5 kHz, 8-bit)</text>
+<text x="74" y="274" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">GPIO 26</text>
+<line x1="310" y1="270" x2="395" y2="270" stroke="#0284C7" stroke-width="2"/>
+<text x="405" y="272" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0284C7">NET: MOTOR_LPWM</text>
+<text x="405" y="287" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">Reverse PWM (5 kHz, 8-bit)</text>
+<text x="74" y="318" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">GPIO 18</text>
+<line x1="310" y1="314" x2="395" y2="314" stroke="#0D9488" stroke-width="2"/>
+<text x="405" y="316" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0D9488">NET: MOTOR_R_EN</text>
+<text x="405" y="331" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">Forward Half-Bridge Enable</text>
+<text x="74" y="362" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">GPIO 19</text>
+<line x1="310" y1="358" x2="395" y2="358" stroke="#0D9488" stroke-width="2"/>
+<text x="405" y="360" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0D9488">NET: MOTOR_L_EN</text>
+<text x="405" y="375" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">Reverse Half-Bridge Enable</text>
+<text x="74" y="406" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">GPIO 21 / 22</text>
+<line x1="310" y1="402" x2="395" y2="402" stroke="#7C3AED" stroke-width="2"/>
+<text x="405" y="404" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#7C3AED">NET: I2C_SDA / SCL</text>
+<text x="405" y="419" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">SH1106 OLED Bus (0x3C)</text>
+<rect x="820" y="110" width="740" height="390" rx="4" fill="#F8FAFC" stroke="#0F2942" stroke-width="2"/>
+<rect x="820" y="110" width="740" height="32" rx="4" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+<text x="834" y="131" font-family="Consolas, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">DRIVER: BTS7960 43A H-BRIDGE MODULE</text>
+<text x="834" y="160" font-family="Consolas, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#1A5F7A">LCSC: C2681534 | 12V-24V Motor Rail</text>
+<rect x="840" y="178" width="250" height="248" rx="4" fill="#FFFFFF" stroke="#1A5F7A" stroke-width="2"/>
+<text x="854" y="200" font-family="Consolas, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#0F2942">MD1: BTS7960</text>
+<text x="854" y="230" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">RPWM / LPWM</text>
+<line x1="1090" y1="226" x2="1175" y2="226" stroke="#0284C7" stroke-width="2"/>
+<text x="1185" y="228" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0284C7">NET: MOTOR_RPWM / LPWM</text>
+<text x="1185" y="243" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">Logic PWM Inputs (3.3V-5V)</text>
+<text x="854" y="274" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">R_EN / L_EN</text>
+<line x1="1090" y1="270" x2="1175" y2="270" stroke="#0D9488" stroke-width="2"/>
+<text x="1185" y="272" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0D9488">NET: MOTOR_R_EN / L_EN</text>
+<text x="1185" y="287" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">Active HIGH Bridge Enables</text>
+<text x="854" y="318" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">VCC / GND</text>
+<line x1="1090" y1="314" x2="1175" y2="314" stroke="#16A34A" stroke-width="2"/>
+<text x="1185" y="316" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#16A34A">NET: PWR_3V3 / GND</text>
+<text x="1185" y="331" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">Isolated Logic Supply</text>
+<text x="854" y="362" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">B+ / B-</text>
+<line x1="1090" y1="358" x2="1175" y2="358" stroke="#DC2626" stroke-width="2"/>
+<text x="1185" y="360" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#DC2626">NET: VMOT_12V / PGND</text>
+<text x="1185" y="375" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">30A Fused Battery + 1000uF Cap</text>
+<text x="854" y="406" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">M+ / M-</text>
+<line x1="1090" y1="402" x2="1175" y2="402" stroke="#D97706" stroke-width="2"/>
+<text x="1185" y="404" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#D97706">NET: DC_MOTOR_OUT</text>
+<text x="1185" y="419" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">Brushed DC Motor Terminals</text>
+<rect x="40" y="530" width="1520" height="260" rx="4" fill="#F8FAFC" stroke="#0F2942" stroke-width="2"/>
+<rect x="40" y="530" width="1520" height="32" rx="4" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+<text x="54" y="551" font-family="Consolas, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">DISPLAY &amp; PROTECTION: SH1106 128x64 OLED + F1 / C1</text>
+<text x="54" y="580" font-family="Consolas, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#1A5F7A">LCSC: C5248024 (OLED) | C9579 (30A Fuse) | C176524 (1000uF Cap)</text>
+<rect x="60" y="598" width="250" height="160" rx="4" fill="#FFFFFF" stroke="#1A5F7A" stroke-width="2"/>
+<text x="74" y="620" font-family="Consolas, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#0F2942">DISP1 / F1 / C1</text>
+<text x="74" y="650" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">DISP1 SDA/SCL</text>
+<line x1="310" y1="646" x2="395" y2="646" stroke="#7C3AED" stroke-width="2"/>
+<text x="405" y="648" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#7C3AED">NET: I2C_SDA / SCL</text>
+<text x="405" y="663" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">GPIO 21 (SDA), GPIO 22 (SCL)</text>
+<text x="74" y="694" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">F1 (30A ATO)</text>
+<line x1="310" y1="690" x2="395" y2="690" stroke="#DC2626" stroke-width="2"/>
+<text x="405" y="692" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#DC2626">NET: VMOT_12V</text>
+<text x="405" y="707" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">Inline Fuse on Battery Positive</text>
+<text x="74" y="738" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#0F2942">C1 (1000uF)</text>
+<line x1="310" y1="734" x2="395" y2="734" stroke="#D97706" stroke-width="2"/>
+<text x="405" y="736" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#D97706">NET: VMOT_DECOUPLE</text>
+<text x="405" y="751" font-family="Consolas, Segoe UI, sans-serif" font-size="9" font-weight="400" fill="#475569">Bulk Capacitor Across B+ and B-</text>
+<rect x="40" y="820" width="1520" height="185" rx="4" fill="#F1F5F9" stroke="#64748B" stroke-width="1"/>
+<text x="58" y="846" font-family="Consolas, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#0F2942">BENCH TESTING &amp; EASYEDA IMPORT NOTES</text>
+<text x="58" y="874" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="400" fill="#334155">- Import into EasyEDA Standard via File -&gt; Open -&gt; EasyEDA Source -&gt; bts7960_esp32_easyeda.json.</text>
+<text x="58" y="898" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="400" fill="#334155">- Keep Logic GND and High-Current PGND joined at a single star point near the supply negative terminal.</text>
+<text x="58" y="922" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="400" fill="#334155">- Always test direction transitions without motor load first and confirm RPWM/LPWM never drive high simultaneously.</text>
+</svg>
