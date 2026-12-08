@@ -2,6 +2,13 @@
 
 Hardware bench-test firmware, **EasyEDA Standard Edition schematic**, SVG diagram, and LCSC BOM for testing a **BTS7960 43A H-Bridge Motor Driver** with live direction/duty telemetry on a **128x64 SH1106 I2C OLED**.
 
+## Schematic Preview & Explanation
+
+![BTS7960 & ESP32 EasyEDA Schematic](./schematics/bts7960_esp32_schematic.svg)
+
+- **ESP32 Controller (`U1`)**: Drives `RPWM` (`GPIO 25`) and `LPWM` (`GPIO 26`) at 5 kHz PWM, enables half-bridges on `GPIO 18`/`19`, and drives the `SH1106` OLED over I2C (`GPIO 21`/`22`).
+- **Power & Protection (`F1`, `C1`)**: Protects the `12V–24V` motor rail with a `30A` ATO fuse and `1000uF` bulk capacitor while keeping logic ground star-tied to power ground.
+
 ## Tech Stack & Hardware
 
 | Component | Purpose |
